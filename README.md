@@ -18,7 +18,7 @@
 - docs/ - **pasta da documentação**
 - README.md
 
-## Como baixar o código:
+## Como baixar o código (Desenvolvedores/Colaboradores):
 1. Clique no botão **Code**
 2. Haverá um link copiável do repositório, clique para copiar ele
 3. Escolha a pasta de sua preferência do seu computador
