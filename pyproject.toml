@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clone-google-keep"
+version = "0.1.0"
+description = "Cópia do Google Keep feita em grupo para aprender Python e trabalho em equipe."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Mauricio Silva" },
+    { name = "Rafael" },
+    { name = "Daniel" },
+    { name = "Leonardo Santos" },
+    { name = "Caio Cruz" },
+    { name = "Fábio Anjos" }
+]
+
+# Bibliotecas que o projeto precisa para rodar.
+# Exemplo: se usarem Flask, fica: dependencies = ["flask>=3.0"]
+dependencies = []
+
+[project.optional-dependencies]
+# Ferramentas só para quem desenvolve (testes, formatação etc.)
+# Instale com: pip install -e ".[dev]"
+dev = [
+    "pytest>=8.0",
+]
+
+# Diz ao setuptools que o código fica dentro da pasta src/
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Configuração do pytest: os testes ficam na pasta tests/
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
