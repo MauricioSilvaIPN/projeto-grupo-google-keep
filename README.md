@@ -19,12 +19,11 @@
 - README.md
 
 ## Como baixar o código (Desenvolvedores/Colaboradores):
-1. Clique no botão **Code**
-2. Haverá um link copiável do repositório, clique para copiar ele
-3. Escolha a pasta de sua preferência do seu computador
+1. Copie a seguinte url: [https://github.com/MauricioSilvaIPN/projeto-grupo-google-keep.git](https://github.com/MauricioSilvaIPN/projeto-grupo-google-keep.git)
+3. Escolha a pasta de sua preferência no seu computador
 4. Dentro da sua pasta, abra o terminal/shell da sua máquina
 5. Cole o comando ```git clone [url copiada]```
-6. Após isso o código será copiada na sua máquina e você poderá mexer e modificar
+6. Após isso o código será copiado na sua máquina e você poderá mexer e modificar
 
 ## Pré-requisitos:
 O que você precisa ter na sua máquina:
